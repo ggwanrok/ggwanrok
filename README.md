@@ -17,7 +17,7 @@
 ## 🔗 Links
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2C4FA8?style=flat-square&logo=vercel&logoColor=white)](https://moongr.vercel.app)
-[![Velog](https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@klmcw1004/series)
+[![Blog](https://img.shields.io/badge/Blog-222222?style=flat-square&logo=githubpages&logoColor=white)](https://ggwanrok.github.io)
 [![Solved.ac](https://img.shields.io/badge/Solved.ac-17CE3A?style=flat-square&logoColor=white)](https://solved.ac/profile/s090710s)
 
 ---
