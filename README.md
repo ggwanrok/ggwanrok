@@ -105,6 +105,9 @@
 ### ArchiPedia (2026.11 - 2026.12)
 **과거 설계 사례를 근거로 RFP의 아키텍처 초안을 만드는 AI 설계 지원 서비스**
 
+**시연 영상**
+[![ArchiPedia Demo Video](https://img.youtube.com/vi/iXefixnYsQo/maxresdefault.jpg)](https://youtu.be/iXefixnYsQo)
+
 **개발 배경**
 - 새 제안요청서(RFP)를 받을 때마다 설계 담당자가 과거 사례와 제약사항을 직접 찾아야 해, 시간이 오래 걸리고 근거를 남기기 어렵다는 문제에서 출발했습니다. 과거 사례를 지식으로 쌓고 이를 근거로 초안을 만드는 서비스를 개발했으며, 5인 팀에서 백엔드와 인프라를 맡았습니다.
 
